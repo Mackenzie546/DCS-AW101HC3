@@ -11,7 +11,7 @@ Roadmap: (subject to change and rearrangement)
   - APU and Power Plant including Main and Accessory drives
   - Hydraulic, Electrical, and Fuel systems
   - Internal and External Lighting
-  - Implementation of limited Aircraft Management System (AMS)
+  - Implementation of Aircraft Management System (AMS)
   - Implementation of Electronic Instrument System (EIS)
   - Implementation of Automatic Flight Control System (AFCS)
   - Role Fit Equipment (Hoist, FLIR Turret and display)
