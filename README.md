@@ -1,2 +1,4 @@
 # DCS-AW101HC3
-folders and files for sharing of DCS AW101 Mod
+Repository for my AW101 Mod. This is very much a hobby and something I am able to work on in my (Limited) free time away from work. 
+
+
